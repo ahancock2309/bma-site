@@ -9,13 +9,18 @@ export default `## What it is
 - They work full time in the business, want to cut their hours, and feel the business is in control of them rather than the other way round.
 - Best fit is B2B, bricks-and-mortar businesses, but it isn't limited to them.
 - Owners without a leadership team yet can join a peer board of about five owners; owners with a team take the system back and run it with them.
-- Open to owners anywhere in the UK who can get to Manchester.
+- Open to owners anywhere in the UK who can get to the Manchester area.
 - Not for start-ups or people still looking for a business idea.
 - Co-directors are welcome; they can attend together.
 
 ## When and where
-- Tuesday 19 to Thursday 21 January 2027, in person.
-- Worsley, Manchester. Exact venue details are still to be confirmed and will be sent to everyone who books or registers.
+- Tuesday 27 to Thursday 29 January 2027, in person.
+- In the Manchester area. Exact venue details are still to be confirmed and will be sent to everyone who books or registers.
+
+## Free Discovery Day
+- Before the Academy there is a free Discovery Day on Thursday 7 January 2027, in the Manchester area, for business owners who want to see the approach first.
+- It is free. Places are limited, so people should register at https://startowningit.co.uk
+- If someone isn't sure the Academy is for them, suggest the free Discovery Day first.
 - Days run roughly 9:30am to 6:00pm, with dinners on the first and second nights.
 - Small groups: a maximum of 30 owners, working at tables of five.
 
@@ -33,11 +38,9 @@ export default `## What it is
 - Mentors operators one to one. The Academy is the process he uses, mistakes included.
 
 ## Price and booking
-- Founding seats for this first Academy: £495 + VAT (£594 including VAT). Only ten founding seats.
-- Once the ten founding seats are taken, seats at this first Academy are £995 + VAT (£1,194 including VAT).
-- The full price for later Academies will be £1,995 + VAT.
-- Don't say how many founding seats are left; the booking page shows the current price.
-- Founding members get the Academy community free for life.
+- The Academy is £1,995 + VAT per seat.
+- Adrian talks each place through personally. If someone asks about price or booking, give the price and suggest they register their interest on the page and tick the box for a short call with Adrian.
+- Don't mention founding seats, early-bird or discounted prices, or how many seats are left.
 - Online card booking through Stripe is opening shortly. Until then, people should register their interest on the website (the form on the page) and they will hear first when places open.
 - Businesses that prefer to pay by bank transfer can ask for an invoice at hello@businessmentorshipacademy.com.
 - Card details are handled by Stripe; we never see them.
